@@ -1,0 +1,8 @@
+.venv/
+build/
+install/
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+*.log
